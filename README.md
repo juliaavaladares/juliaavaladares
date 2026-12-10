@@ -5,8 +5,7 @@
 
 ## Reach me out 👇🏼
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/juliavaladares/)](hhttps://www.linkedin.com/in/juliavaladares/) 
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-violet?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/juliaavaladaress/)](https://www.instagram.com/juliaavaladaress/) 
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/juliavaladares/)](hhttps://www.linkedin.com/in/juliavaladares/)  
 [![Gmail Badge](https://img.shields.io/badge/-julia.valadares@ice.ufjf.br-FF0000?style=flat-square&logo=Gmail&logoColor=white&link=mailto:julia.valadares@ice.ufjf.br)](mailto:julia.valadares@ice.ufjf.br)
 
 ---
